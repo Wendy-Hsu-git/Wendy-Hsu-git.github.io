@@ -74,7 +74,7 @@ Contact: weitinghsu2026@gmail.com
 </tr>
 <tr>
 <td align="center">
-<img src=<img width="3024" height="4032" alt="4" src="https://github.com/user-attachments/assets/adca623c-3094-4edc-9c1c-8b9993549ced" />
+<img src="https://github.com/user-attachments/assets/adca623c-3094-4edc-9c1c-8b9993549ced" width="240" alt="4" />
 </td>
 <td>
 <strong><a href="https://github.com/Wendy-Hsu-git/blooming-mechanism">Blooming Mechanism</a></strong><br />
