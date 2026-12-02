@@ -87,7 +87,7 @@ Contact: weitinghsu2026@gmail.com
 </tr>
 <tr>
 <td align="center">
-<img src="REPLACE_WITH_DRAG_AND_DROP_IMAGE" width="240" alt="Pac-Snake C++ Game" />
+<img src="https://github.com/user-attachments/assets/46197147-4425-417d-a88c-3aaefed2f856" width="240" alt="Pac-Snake C++ Game" />
 </td>
 <td>
 <strong><a href="https://github.com/Wendy-Hsu-git/pac-snake-cpp">Pac-Snake Game Development</a></strong><br />
