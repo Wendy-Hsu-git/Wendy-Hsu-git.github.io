@@ -19,8 +19,9 @@ Contact: weitinghsu2026@gmail.com
 <tbody>
 <tr>
 <td align="center">
-<!-- 編輯時把這整行換成你拖曳上傳的圖片 -->
-<img src="REPLACE_WITH_DRAG_AND_DROP_IMAGE" width="240" alt="sEMG Fatigue Analysis" />
+
+<img src="https://github.com/user-attachments/assets/0cafa608-ac4f-4e41-ba6c-e1ad8ac80893" width="240" alt="sEMG Fatigue Analysis" />
+
 </td>
 <td>
 <strong><a href="https://github.com/Wendy-Hsu-git/semg-fatigue-analysis">sEMG-Based Forearm Muscle Fatigue Analysis System</a></strong><br />
@@ -35,7 +36,8 @@ Contact: weitinghsu2026@gmail.com
 </tr>
 <tr>
 <td align="center">
-<img src="REPLACE_WITH_DRAG_AND_DROP_IMAGE" width="240" alt="Bingo Grid Robot" />
+<img src="https://github.com/user-attachments/assets/a3acd89f-ebdb-413b-b42d-f9630e9406e4" width="240" alt="Bingo Grid Robot" />
+
 </td>
 <td>
 <strong><a href="https://github.com/Wendy-Hsu-git/bingo-grid-robot">Remote-Controlled Robot for a Bingo Grid Competition</a></strong><br />
@@ -48,8 +50,9 @@ Contact: weitinghsu2026@gmail.com
 </tr>
 <tr>
 <td align="center">
-<img src="REPLACE_WITH_DRAG_AND_DROP_IMAGE" width="240" alt="ASME Sorting Robot" />
+<img src="https://github.com/user-attachments/assets/a1799231-a17a-4c89-bf64-5b0431daf652" width="240" alt="ASME Sorting Robot" />
 </td>
+
 <td>
 <strong><a href="https://github.com/Wendy-Hsu-git/asme-sorting-robot">ASME Taiwan Student Design Competition</a></strong><br />
 <em>Competition · 3-Person Team · 2025</em>
@@ -61,11 +64,12 @@ Contact: weitinghsu2026@gmail.com
 </tr>
 <tr>
 <td align="center">
-<img src="REPLACE_WITH_DRAG_AND_DROP_IMAGE" width="240" alt="iTron Autonomous Vehicle" />
+<img src="https://github.com/user-attachments/assets/c47b66e4-5374-4ba9-a9ba-2ec62b51bba0" width="240" alt="iTron Autonomous Vehicle" />
 </td>
 <td>
 <strong><a href="https://github.com/Wendy-Hsu-git/itron-line-follower">NYCU iTron Robotics Club — Autonomous Vehicle &amp; Leadership</a></strong><br />
 <em>Robotics Club · Joined Oct 2023</em>
+
 <ul>
 <li>Built an Arduino vehicle with remote-control and autonomous line-following functions using Arduino and EasyEDA.</li>
 <li>Led the 8th freshman end-of-term competition (rule design, hosting, and instruction).</li>
